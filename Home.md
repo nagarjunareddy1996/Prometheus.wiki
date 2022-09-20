@@ -1,1 +1,1 @@
-Welcome to the Prometheus wiki!
+[prometheus installation](https://github.com/DeekshithSN/Prometheus.wiki.git)
